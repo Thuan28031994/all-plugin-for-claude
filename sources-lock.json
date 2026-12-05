@@ -9,7 +9,7 @@
     "mattpocock-skills": {
       "repository": "mattpocock/skills",
       "branch": "main",
-      "sha": "4536c43243015826ff5a107fa6379f3f2419ae6c"
+      "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc"
     },
     "ecc": {
       "repository": "affaan-m/ECC",
@@ -29,12 +29,12 @@
     "ui-ux-pro-max": {
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
       "branch": "main",
-      "sha": "81926e821c58e2fd2072db285ff21ae68c19d01f"
+      "sha": "d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f"
     },
     "gstack": {
       "repository": "garrytan/gstack",
       "branch": "main",
-      "sha": "41750a2f55bce2636aad7a718440f50dfeab18e1"
+      "sha": "b3c98a29703355c5c9392b7ef63bc59c48529e56"
     },
     "caveman": {
       "repository": "JuliusBrussee/caveman",
@@ -64,7 +64,7 @@
     "hyperframes": {
       "repository": "heygen-com/hyperframes",
       "branch": "main",
-      "sha": "8efb5acfac6d8050a7078561a93a387ecb131ecb"
+      "sha": "f5b57c46a5a8514ab4d3a26066c535a6865afd0e"
     },
     "marketingskills": {
       "repository": "coreyhaines31/marketingskills",
