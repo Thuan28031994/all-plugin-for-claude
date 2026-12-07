@@ -29,12 +29,12 @@
     "ui-ux-pro-max": {
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
       "branch": "main",
-      "sha": "10c940056cce709c05df020b40e7113d62b3a30e"
+      "sha": "10228aa6ab781b803a3f3fe9e47c19344376d728"
     },
     "gstack": {
       "repository": "garrytan/gstack",
       "branch": "main",
-      "sha": "8f0b1a05d876ccbe72696484a08ee784dd8202ab"
+      "sha": "6d2196be0c4b168761825cae9821e20b4bcfefb5"
     },
     "caveman": {
       "repository": "JuliusBrussee/caveman",
@@ -64,12 +64,12 @@
     "hyperframes": {
       "repository": "heygen-com/hyperframes",
       "branch": "main",
-      "sha": "f00fff5892cc5d1300bf408f2ebaa037bd419956"
+      "sha": "8ffac1efd6e9bf09a175e111b3d4372817703da6"
     },
     "marketingskills": {
       "repository": "coreyhaines31/marketingskills",
       "branch": "main",
-      "sha": "7f27586ad939437a79600c5643278073cdbc089d"
+      "sha": "b985a4d730746020a35e0cc5b40b41ce09b296d4"
     }
   }
 }
