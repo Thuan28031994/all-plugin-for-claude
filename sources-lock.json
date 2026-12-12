@@ -4,12 +4,12 @@
     "superpowers": {
       "repository": "obra/superpowers",
       "branch": "main",
-      "sha": "22f0b463e7a5e579904dd6211a520321035526f7"
+      "sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
     },
     "mattpocock-skills": {
       "repository": "mattpocock/skills",
       "branch": "main",
-      "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da"
+      "sha": "8497ce434abe59d36dc159ef47d46b4f84912c4f"
     },
     "ecc": {
       "repository": "affaan-m/ECC",
@@ -24,17 +24,17 @@
     "ponytail": {
       "repository": "DietrichGebert/ponytail",
       "branch": "main",
-      "sha": "14f133a35df6c6e629faaec19135c0aa79d05665"
+      "sha": "4b36f09c2754e7663f93afe1ee8b79b684e59356"
     },
     "ui-ux-pro-max": {
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
       "branch": "main",
-      "sha": "95b29e8302d486bb41278b3e0d3602637d7e059a"
+      "sha": "24355cfcc5296872bd9ebda9fe523f8b92230075"
     },
     "gstack": {
       "repository": "garrytan/gstack",
       "branch": "main",
-      "sha": "bebfffe3d052d3881ae9d748211dc23be82b9266"
+      "sha": "dcd1627d952db2312b8102c971fa62ad8815a705"
     },
     "caveman": {
       "repository": "JuliusBrussee/caveman",
@@ -49,7 +49,7 @@
     "claude-mem": {
       "repository": "thedotmack/claude-mem",
       "branch": "main",
-      "sha": "d29bfbbadd2b78a901b95b6b0ff1fe184c3b8a85"
+      "sha": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21"
     },
     "humanizer": {
       "repository": "blader/humanizer",
@@ -64,12 +64,12 @@
     "hyperframes": {
       "repository": "heygen-com/hyperframes",
       "branch": "main",
-      "sha": "f5072610139cd315246447f49a9db3fb15b1ea2d"
+      "sha": "343639e854369240d9d1b2d4ce4421683cf323f6"
     },
     "marketingskills": {
       "repository": "coreyhaines31/marketingskills",
       "branch": "main",
-      "sha": "0e8a5183e8c9837db26a5645cdb536912c548ceb"
+      "sha": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1"
     }
   }
 }
