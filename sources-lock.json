@@ -9,12 +9,12 @@
     "mattpocock-skills": {
       "repository": "mattpocock/skills",
       "branch": "main",
-      "sha": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf"
+      "sha": "4cf254eb8ad1036500595515332f8b3030c25cce"
     },
     "ecc": {
       "repository": "affaan-m/ECC",
       "branch": "main",
-      "sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      "sha": "98f77d1ca4f7c0a4bbfa6272f980d4cedf9804c5"
     },
     "anthropic-skills": {
       "repository": "anthropics/skills",
@@ -24,17 +24,17 @@
     "ponytail": {
       "repository": "DietrichGebert/ponytail",
       "branch": "main",
-      "sha": "5cc61361772831d090f2f4c37129580d3be692ff"
+      "sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
     },
     "ui-ux-pro-max": {
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
       "branch": "main",
-      "sha": "dc798091282c826f85948d65968ac75492e62b9d"
+      "sha": "2fb3173ce9dced5df78755fd71c1bbee421c6701"
     },
     "gstack": {
       "repository": "garrytan/gstack",
       "branch": "main",
-      "sha": "bc24899aec5ae21c38a545d83559bd662cfb416a"
+      "sha": "f0b767518cc2aa1be43a7a355f82d7d4e60988bd"
     },
     "caveman": {
       "repository": "JuliusBrussee/caveman",
@@ -49,7 +49,7 @@
     "claude-mem": {
       "repository": "thedotmack/claude-mem",
       "branch": "main",
-      "sha": "5a022cac2a9624ab6e31b7f5cad677dda566d356"
+      "sha": "35fbcb5b549e0c0585e4ec538f38f67eeef093e1"
     },
     "humanizer": {
       "repository": "blader/humanizer",
@@ -64,12 +64,12 @@
     "hyperframes": {
       "repository": "heygen-com/hyperframes",
       "branch": "main",
-      "sha": "ed020cabb5b10b85fd26d650a70b6981e3faaa20"
+      "sha": "8f3558a8d3007ca95d267c2f2a8990d874444f5e"
     },
     "marketingskills": {
       "repository": "coreyhaines31/marketingskills",
       "branch": "main",
-      "sha": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1"
+      "sha": "913b9028f33948979784d5fe012f604d42eb9b7c"
     }
   }
 }
