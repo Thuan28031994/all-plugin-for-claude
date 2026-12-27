@@ -34,7 +34,7 @@
     "gstack": {
       "repository": "garrytan/gstack",
       "branch": "main",
-      "sha": "1c36de1ee1e91239490ce14fe6f938d16dbd899f"
+      "sha": "34db7fa2473e1a5584b733b066e6e01972c12a36"
     },
     "caveman": {
       "repository": "JuliusBrussee/caveman",
@@ -49,7 +49,7 @@
     "claude-mem": {
       "repository": "thedotmack/claude-mem",
       "branch": "main",
-      "sha": "f4c7fa8ef78f10a45a6941b8fde4f6a981f69748"
+      "sha": "d265bfb795e6a054629e40f5c22eab2e55a9a757"
     },
     "humanizer": {
       "repository": "blader/humanizer",
@@ -64,7 +64,7 @@
     "hyperframes": {
       "repository": "heygen-com/hyperframes",
       "branch": "main",
-      "sha": "1ae411802f2033a7c9f6b155e1fd1a0983cb4df6"
+      "sha": "59a5df5968d3c7e91f8a7df9f14c2500d0c26501"
     },
     "marketingskills": {
       "repository": "coreyhaines31/marketingskills",
