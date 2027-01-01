@@ -14,7 +14,7 @@
     "ecc": {
       "repository": "affaan-m/ECC",
       "branch": "main",
-      "sha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9"
+      "sha": "7764fe5576f6f9bafc03b2d89421a3c3fa4cf9a3"
     },
     "anthropic-skills": {
       "repository": "anthropics/skills",
@@ -34,7 +34,7 @@
     "gstack": {
       "repository": "garrytan/gstack",
       "branch": "main",
-      "sha": "1be97c98de919650ec97e69bfb7a4e0b6ff06272"
+      "sha": "1ec93813b05036cc3e3d9121818985d8acf0cbfd"
     },
     "caveman": {
       "repository": "JuliusBrussee/caveman",
@@ -49,7 +49,7 @@
     "claude-mem": {
       "repository": "thedotmack/claude-mem",
       "branch": "main",
-      "sha": "d28afb1bfbdc416383dc8ec4231f91277616342e"
+      "sha": "e7d611964d4b75a96d1e9e9722c2dbeca2612638"
     },
     "humanizer": {
       "repository": "blader/humanizer",
@@ -64,7 +64,7 @@
     "hyperframes": {
       "repository": "heygen-com/hyperframes",
       "branch": "main",
-      "sha": "e988adeedce2405a4b464cc926f246ccdea631b6"
+      "sha": "010bcf21d60a6ec30d92c62e7f8438060615e582"
     },
     "marketingskills": {
       "repository": "coreyhaines31/marketingskills",
